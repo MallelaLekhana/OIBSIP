@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="A modern temperature converter for Celsius, Fahrenheit and Kelvin."
+    >
+
+    <title>Thermo | Temperature Converter</title>
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+<body>
+
+    <main class="app">
+
+        <div class="ambient ambient-one"></div>
+        <div class="ambient ambient-two"></div>
+
+        <header class="header">
+
+            <a
+                href="#"
+                class="logo"
+                aria-label="Thermo home"
+            >
+                THERMO<span>.</span>
+            </a>
+
+            <p class="header-label">
+                TEMPERATURE CONVERTER
+            </p>
+
+            <div class="live-status">
+                <span class="status-dot"></span>
+                SYSTEM READY
+            </div>
+
+        </header>
+
+
+        <section class="hero">
+
+            <div class="hero-copy">
+
+                <p class="eyebrow">
+                    SIMPLE • PRECISE • INSTANT
+                </p>
+
+                <h1>
+                    Temperature,
+                    <span>translated.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Convert between Celsius, Fahrenheit,
+                    and Kelvin with precision — instantly.
+                </p>
+
+            </div>
+
+
+            <div class="converter-shell">
+
+                <div class="converter-top">
+
+                    <p>
+                        01 / CONVERTER
+                    </p>
+
+                    <button
+                        class="reset-btn"
+                        id="resetBtn"
+                        type="button"
+                    >
+                        RESET
+                    </button>
+
+                </div>
+
+
+                <div class="input-section">
+
+                    <label for="temperatureInput">
+                        ENTER TEMPERATURE
+                    </label>
+
+                    <div class="temperature-input-wrap">
+
+                        <input
+                            type="number"
+                            id="temperatureInput"
+                            placeholder="0"
+                            step="any"
+                            autocomplete="off"
+                        >
+
+                        <span
+                            class="input-symbol"
+                            id="inputSymbol"
+                        >
+                            °C
+                        </span>
+
+                    </div>
+
+                    <p
+                        class="error-message"
+                        id="errorMessage"
+                        aria-live="polite"
+                    ></p>
+
+                </div>
+
+
+                <div class="unit-section">
+
+                    <p class="field-label">
+                        FROM
+                    </p>
+
+                    <div
+                        class="unit-options"
+                        id="fromUnits"
+                    >
+
+                        <button
+                            class="unit-btn active"
+                            type="button"
+                            data-unit="celsius"
+                        >
+                            <span>°C</span>
+                            CELSIUS
+                        </button>
+
+                        <button
+                            class="unit-btn"
+                            type="button"
+                            data-unit="fahrenheit"
+                        >
+                            <span>°F</span>
+                            FAHRENHEIT
+                        </button>
+
+                        <button
+                            class="unit-btn"
+                            type="button"
+                            data-unit="kelvin"
+                        >
+                            <span>K</span>
+                            KELVIN
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="conversion-divider">
+
+                    <span></span>
+
+                    <button
+                        class="swap-btn"
+                        id="swapBtn"
+                        type="button"
+                        aria-label="Swap temperature units"
+                    >
+                        ⇅
+                    </button>
+
+                    <span></span>
+
+                </div>
+
+
+                <div class="unit-section">
+
+                    <p class="field-label">
+                        TO
+                    </p>
+
+                    <div
+                        class="unit-options"
+                        id="toUnits"
+                    >
+
+                        <button
+                            class="unit-btn"
+                            type="button"
+                            data-unit="celsius"
+                        >
+                            <span>°C</span>
+                            CELSIUS
+                        </button>
+
+                        <button
+                            class="unit-btn active"
+                            type="button"
+                            data-unit="fahrenheit"
+                        >
+                            <span>°F</span>
+                            FAHRENHEIT
+                        </button>
+
+                        <button
+                            class="unit-btn"
+                            type="button"
+                            data-unit="kelvin"
+                        >
+                            <span>K</span>
+                            KELVIN
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    class="convert-btn"
+                    id="convertBtn"
+                    type="button"
+                >
+                    <span>CONVERT TEMPERATURE</span>
+                    <span class="convert-arrow">↗</span>
+                </button>
+
+
+                <div
+                    class="result-panel"
+                    id="resultPanel"
+                    aria-live="polite"
+                >
+
+                    <div class="result-header">
+
+                        <p>
+                            CONVERSION RESULT
+                        </p>
+
+                        <span id="resultUnitLabel">
+                            FAHRENHEIT
+                        </span>
+
+                    </div>
+
+                    <div class="result-value">
+
+                        <span id="resultNumber">
+                            32
+                        </span>
+
+                        <span
+                            class="result-symbol"
+                            id="resultSymbol"
+                        >
+                            °F
+                        </span>
+
+                    </div>
+
+                    <p
+                        class="conversion-formula"
+                        id="conversionFormula"
+                    >
+                        0°C is equal to 32°F
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer class="footer">
+
+            <p>
+                OASIS INFOBYTE • WEB DEVELOPMENT INTERNSHIP
+            </p>
+
+            <p>
+                DESIGNED & DEVELOPED BY
+                <strong>MALLELA LEKHANA</strong>
+            </p>
+
+            <p>
+                2026
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

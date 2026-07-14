@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Wanderly - Discover extraordinary destinations and unforgettable travel experiences."
+    >
+
+    <title>Wanderly | Travel Beyond Ordinary</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVIGATION ================= -->
+
+    <header class="header" id="home">
+
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                WANDERLY<span>.</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+
+                <li>
+                    <a href="#destinations" class="nav-link">Destinations</a>
+                </li>
+
+                <li>
+                    <a href="#experiences" class="nav-link">Experiences</a>
+                </li>
+
+                <li>
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+
+            </ul>
+
+            <a href="#destinations" class="nav-button">
+                Explore Now
+            </a>
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                aria-label="Open navigation menu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content container">
+
+                <p class="hero-label">
+                    YOUR JOURNEY BEGINS HERE
+                </p>
+
+                <h1>
+                    Travel beyond
+                    <span>the ordinary.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover extraordinary destinations, authentic experiences,
+                    and unforgettable journeys thoughtfully created for the
+                    curious traveller.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#destinations" class="primary-button">
+                        Explore Destinations
+                        <span>→</span>
+                    </a>
+
+                    <a href="#about" class="secondary-button">
+                        Our Story
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-scroll">
+
+                <span>SCROLL TO DISCOVER</span>
+
+                <div class="scroll-line"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="intro section" id="about">
+
+            <div class="container intro-grid">
+
+                <div class="section-heading">
+
+                    <p class="section-label">
+                        WHY WANDERLY
+                    </p>
+
+                    <h2>
+                        The world is waiting.
+                        <span>Go find it.</span>
+                    </h2>
+
+                </div>
+
+                <div class="intro-content">
+
+                    <p>
+                        We believe travel is more than visiting new places.
+                        It is about discovering new perspectives, creating
+                        meaningful memories, and experiencing the world in
+                        ways that stay with you forever.
+                    </p>
+
+                    <a href="#experiences" class="text-link">
+                        Discover our approach
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DESTINATIONS ================= -->
+
+        <section class="destinations section" id="destinations">
+
+            <div class="container">
+
+                <div class="destination-header">
+
+                    <div class="section-heading">
+
+                        <p class="section-label">
+                            CURATED FOR YOU
+                        </p>
+
+                        <h2>
+                            Places worth
+                            <span>getting lost in.</span>
+                        </h2>
+
+                    </div>
+
+                    <p class="destination-description">
+                        Handpicked destinations for travellers who seek
+                        beauty, culture, adventure, and stories worth telling.
+                    </p>
+
+                </div>
+
+
+                <div class="destination-grid">
+
+                    <article class="destination-card">
+
+                        <img
+                            src="assets/images/bali.jpg"
+                            alt="Beautiful tropical landscape in Bali"
+                        >
+
+                        <div class="card-overlay"></div>
+
+                        <div class="card-content">
+
+                            <p>INDONESIA</p>
+
+                            <h3>Bali</h3>
+
+                            <span>Island of the Gods</span>
+
+                        </div>
+
+                        <button
+                            class="card-button destination-open"
+                            data-destination="bali"
+                            aria-label="View Bali details"
+                        >
+                            ↗
+                        </button>
+
+                    </article>
+
+
+                    <article class="destination-card">
+
+                        <img
+                            src="assets/images/santorini.jpg"
+                            alt="White buildings in Santorini"
+                        >
+
+                        <div class="card-overlay"></div>
+
+                        <div class="card-content">
+
+                            <p>GREECE</p>
+
+                            <h3>Santorini</h3>
+
+                            <span>Aegean dreams</span>
+
+                        </div>
+
+                        <button
+                            class="card-button destination-open"
+                            data-destination="santorini"
+                            aria-label="View Santorini details"
+                        >
+                            ↗
+                        </button>
+
+                    </article>
+
+
+                    <article class="destination-card">
+
+                        <img
+                            src="assets/images/switzerland.jpg"
+                            alt="Swiss Alps mountain landscape"
+                        >
+
+                        <div class="card-overlay"></div>
+
+                        <div class="card-content">
+
+                            <p>SWITZERLAND</p>
+
+                            <h3>Swiss Alps</h3>
+
+                            <span>Beyond the peaks</span>
+
+                        </div>
+
+                        <button
+                            class="card-button destination-open"
+                            data-destination="switzerland"
+                            aria-label="View Swiss Alps details"
+                        >
+                            ↗
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= GENERAL EXPERIENCES ================= -->
+
+        <section class="experiences section" id="experiences">
+
+            <div class="container">
+
+                <div class="experience-heading">
+
+                    <p class="section-label">
+                        TRAVEL DIFFERENTLY
+                    </p>
+
+                    <h2>
+                        Experiences that
+                        <span>stay with you.</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="experience-grid">
+
+                    <article class="experience-card">
+
+                        <span class="experience-number">01</span>
+
+                        <div class="experience-icon">◇</div>
+
+                        <h3>Hidden Places</h3>
+
+                        <p>
+                            Step away from crowded routes and discover
+                            remarkable places known only to those who
+                            truly explore.
+                        </p>
+
+                    </article>
+
+
+                    <article class="experience-card">
+
+                        <span class="experience-number">02</span>
+
+                        <div class="experience-icon">◎</div>
+
+                        <h3>Local Stories</h3>
+
+                        <p>
+                            Meet local communities, experience authentic
+                            traditions, and hear the stories that give
+                            every destination its soul.
+                        </p>
+
+                    </article>
+
+
+                    <article class="experience-card">
+
+                        <span class="experience-number">03</span>
+
+                        <div class="experience-icon">△</div>
+
+                        <h3>Wild Adventures</h3>
+
+                        <p>
+                            Chase extraordinary moments through mountains,
+                            oceans, forests, and landscapes that challenge
+                            your sense of possibility.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= QUOTE ================= -->
+
+        <section class="travel-quote">
+
+            <div class="quote-overlay"></div>
+
+            <div class="quote-content container">
+
+                <p class="section-label">
+                    A DIFFERENT WAY TO SEE THE WORLD
+                </p>
+
+                <blockquote>
+                    “We travel not to escape life,
+                    but for life not to escape us.”
+                </blockquote>
+
+                <a href="#destinations" class="primary-button">
+                    Start Your Journey
+                    <span>→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= STATISTICS ================= -->
+
+        <section class="statistics">
+
+            <div class="container statistics-grid">
+
+                <div class="stat-item">
+
+                    <h3 data-target="48">0</h3>
+
+                    <p>DESTINATIONS</p>
+
+                </div>
+
+                <div class="stat-item">
+
+                    <h3 data-target="12">0</h3>
+
+                    <p>YEARS EXPLORING</p>
+
+                </div>
+
+                <div class="stat-item">
+
+                    <h3 data-target="18">0</h3>
+
+                    <p>THOUSAND TRAVELLERS</p>
+
+                </div>
+
+                <div class="stat-item">
+
+                    <h3 data-target="96">0</h3>
+
+                    <p>PERCENT HAPPY</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= NEWSLETTER ================= -->
+
+        <section class="newsletter section">
+
+            <div class="container newsletter-grid">
+
+                <div>
+
+                    <p class="section-label">
+                        THE WANDERLY LETTER
+                    </p>
+
+                    <h2>
+                        Stories from
+                        <span>somewhere beautiful.</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="newsletter-content">
+
+                    <p>
+                        Thoughtful travel stories, hidden destinations,
+                        and inspiration delivered occasionally to your inbox.
+                    </p>
+
+                    <form
+                        class="newsletter-form"
+                        id="newsletterForm"
+                    >
+
+                        <input
+                            type="email"
+                            id="emailInput"
+                            placeholder="Your email address"
+                            aria-label="Email address"
+                            required
+                        >
+
+                        <button
+                            type="submit"
+                            aria-label="Subscribe"
+                        >
+                            →
+                        </button>
+
+                    </form>
+
+                    <p
+                        class="form-message"
+                        id="formMessage"
+                    ></p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+                    WANDERLY<span>.</span>
+                </a>
+
+                <p>
+                    Travel beyond ordinary.
+                    Discover the extraordinary.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <div>
+
+                    <h4>EXPLORE</h4>
+
+                    <a href="#destinations">Destinations</a>
+
+                    <a href="#experiences">Experiences</a>
+
+                    <a href="#about">Our Story</a>
+
+                </div>
+
+
+                <div>
+
+                    <h4>FOLLOW</h4>
+
+                    <a href="#">Instagram</a>
+
+                    <a href="#">LinkedIn</a>
+
+                    <a href="#">YouTube</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="container footer-bottom">
+
+            <p>
+                © 2026 Wanderly. Crafted with curiosity.
+            </p>
+
+            <p>
+                OASIS INFOBYTE INTERNSHIP · LEVEL 1 · TASK 1
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= DESTINATION MODAL ================= -->
+
+    <div
+        class="destination-modal"
+        id="destinationModal"
+        aria-hidden="true"
+    >
+
+        <div class="modal-backdrop"></div>
+
+
+        <div class="modal-content">
+
+            <button
+                class="modal-close"
+                id="modalClose"
+                aria-label="Close destination details"
+            >
+                ×
+            </button>
+
+
+            <!-- DESTINATION OVERVIEW -->
+
+            <div
+                class="modal-view modal-overview active-view"
+                id="overviewView"
+            >
+
+                <div class="modal-image">
+
+                    <img
+                        src="assets/images/bali.jpg"
+                        alt=""
+                        id="modalImage"
+                    >
+
+                </div>
+
+
+                <div class="modal-information">
+
+                    <p
+                        class="modal-country"
+                        id="modalCountry"
+                    >
+                        INDONESIA
+                    </p>
+
+                    <h2 id="modalTitle">
+                        Bali
+                    </h2>
+
+                    <p
+                        class="modal-subtitle"
+                        id="modalSubtitle"
+                    >
+                        Island of the Gods
+                    </p>
+
+
+                    <div class="modal-meta">
+
+                        <span id="modalDuration">
+                            7 DAYS
+                        </span>
+
+                        <span>·</span>
+
+                        <span id="modalType">
+                            TROPICAL ESCAPE
+                        </span>
+
+                    </div>
+
+
+                    <p
+                        class="modal-description"
+                        id="modalDescription"
+                    ></p>
+
+
+                    <button
+                        class="modal-action"
+                        id="modalAction"
+                    >
+                        EXPLORE EXPERIENCES
+                        <span>→</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- DESTINATION EXPERIENCES -->
+
+            <div
+                class="modal-view experience-view"
+                id="experienceView"
+            >
+
+                <div class="destination-experience-content">
+
+                    <p
+                        class="modal-country"
+                        id="experienceCountry"
+                    ></p>
+
+                    <h2>
+                        Curated experiences in
+                        <span id="experienceDestination"></span>
+                    </h2>
+
+
+                    <div
+                        class="destination-experience-grid"
+                        id="destinationExperienceGrid"
+                    ></div>
+
+
+                    <button
+                        class="experience-back"
+                        id="experienceBack"
+                    >
+                        ← BACK TO DESTINATION
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
